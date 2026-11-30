@@ -17,3 +17,7 @@ coverage/
 
 # OS and editor clutter
 .DS_Store
+
+# Personal, never commit
+PERSONAL_AGENT.md
+CLAUDE.local.md
