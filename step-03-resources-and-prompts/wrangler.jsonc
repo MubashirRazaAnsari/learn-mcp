@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Each step is its own Worker, so deploying this doesn't replace step 1.
+  "name": "learn-mcp-step-03",
+  "main": "src/index.ts",
+  // Set to the day this step was created. No nodejs_compat flag: Node.js
+  // compatibility is on by default for dates from 2026-08-04.
+  "compatibility_date": "2026-11-30",
+  "observability": { "enabled": true },
+  // Notes live in Workers KV, never in the Worker's memory.
+  // Namespace "learn-mcp-step-03-notes". The id is not a secret: it only works with this account's API token.
+  // Local dev and tests still use a local KV store, never this one.
+  "kv_namespaces": [{ "binding": "NOTES", "id": "c746dbbf0aaa4d6cb9176774e184befa" }]
+}
